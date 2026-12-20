@@ -1,0 +1,88 @@
+test_set,condition,rule,valid_of_1000,strict_f1,mean_prompt_tokens,mean_generated_tokens,median_generated_tokens,limit_share
+Java-Python SD,Phi-3 base,gen_paper,433,0.4450,,,,
+Java-Python SD,Phi-3 base,gen_lenient,1000,0.6943,,,,
+Java-Python SD,Phi-3 base,force,1000,0.6935,723.367,132.906,95.0,0.0
+Java-Python SD,Phi-3 base,direct,0,,,,,
+Java-Python DD,Phi-3 base,gen_paper,436,0.4942,,,,
+Java-Python DD,Phi-3 base,gen_lenient,999,0.7419,,,,
+Java-Python DD,Phi-3 base,force,1000,0.7419,1005.255,128.149,79.0,0.0
+Java-Python DD,Phi-3 base,direct,0,,,,,
+Rust-Ruby DD,Phi-3 base,gen_paper,238,0.2779,,,,
+Rust-Ruby DD,Phi-3 base,gen_lenient,992,0.5394,,,,
+Rust-Ruby DD,Phi-3 base,force,1000,0.5452,2924.056,170.009,187.0,0.002
+Rust-Ruby DD,Phi-3 base,direct,0,,,,,
+Java-Python SD,Phi-3 KD-pj,gen_paper,12,0.0020,,,,
+Java-Python SD,Phi-3 KD-pj,gen_lenient,927,0.6555,,,,
+Java-Python SD,Phi-3 KD-pj,force,1000,0.6433,723.367,1298.222,858.0,0.114
+Java-Python SD,Phi-3 KD-pj,direct,0,,,,,
+Java-Python DD,Phi-3 KD-pj,gen_paper,5,0.0000,,,,
+Java-Python DD,Phi-3 KD-pj,gen_lenient,919,0.6967,,,,
+Java-Python DD,Phi-3 KD-pj,force,1000,0.7092,1000.063,1304.292,921.5,0.105
+Java-Python DD,Phi-3 KD-pj,direct,0,,,,,
+Rust-Ruby DD,Phi-3 KD-pj,gen_paper,2,0.0000,,,,
+Rust-Ruby DD,Phi-3 KD-pj,gen_lenient,934,0.6700,,,,
+Rust-Ruby DD,Phi-3 KD-pj,force,1000,0.6641,2781.276,1243.774,857.5,0.101
+Rust-Ruby DD,Phi-3 KD-pj,direct,0,,,,,
+Java-Python SD,Phi-3 SFT-r,gen_paper,0,,,,,
+Java-Python SD,Phi-3 SFT-r,gen_lenient,1000,0.8575,677.367,2.0,2.0,0.0
+Java-Python SD,Phi-3 SFT-r,direct,1000,0.8613,,,,
+Java-Python DD,Phi-3 SFT-r,gen_paper,0,,,,,
+Java-Python DD,Phi-3 SFT-r,gen_lenient,1000,0.8691,959.347,2.0,2.0,0.0
+Java-Python DD,Phi-3 SFT-r,direct,1000,0.8699,,,,
+Rust-Ruby DD,Phi-3 SFT-r,gen_paper,0,,,,,
+Rust-Ruby DD,Phi-3 SFT-r,gen_lenient,1000,0.7503,2880.586,2.0,2.0,0.0
+Rust-Ruby DD,Phi-3 SFT-r,direct,1000,0.7575,,,,
+Java-Python SD,Qwen base,gen_paper,130,0.1900,,,,
+Java-Python SD,Qwen base,gen_lenient,1000,0.8862,,,,
+Java-Python SD,Qwen base,force,1000,0.8862,556.457,52.53,53.0,0.0
+Java-Python SD,Qwen base,direct,0,,,,,
+Java-Python DD,Qwen base,gen_paper,182,0.2206,,,,
+Java-Python DD,Qwen base,gen_lenient,1000,0.7851,,,,
+Java-Python DD,Qwen base,force,1000,0.7851,776.182,52.452,53.0,0.0
+Java-Python DD,Qwen base,direct,0,,,,,
+Rust-Ruby DD,Qwen base,gen_paper,653,0.5601,,,,
+Rust-Ruby DD,Qwen base,gen_lenient,1000,0.7439,,,,
+Rust-Ruby DD,Qwen base,force,1000,0.7439,2696.577,52.684,53.0,0.0
+Rust-Ruby DD,Qwen base,direct,0,,,,,
+Java-Python SD,Qwen KD-pj (full-seq),gen_paper,5,0.0040,,,,
+Java-Python SD,Qwen KD-pj (full-seq),gen_lenient,855,0.4893,,,,
+Java-Python SD,Qwen KD-pj (full-seq),force,1000,0.5140,556.457,1382.052,802.5,0.159
+Java-Python SD,Qwen KD-pj (full-seq),direct,0,,,,,
+Java-Python DD,Qwen KD-pj (full-seq),gen_paper,4,0.0000,,,,
+Java-Python DD,Qwen KD-pj (full-seq),gen_lenient,841,0.6018,,,,
+Java-Python DD,Qwen KD-pj (full-seq),force,1000,0.6453,773.586,1472.163,934.5,0.167
+Java-Python DD,Qwen KD-pj (full-seq),direct,0,,,,,
+Rust-Ruby DD,Qwen KD-pj (full-seq),gen_paper,3,0.0000,,,,
+Rust-Ruby DD,Qwen KD-pj (full-seq),gen_lenient,834,0.5566,,,,
+Rust-Ruby DD,Qwen KD-pj (full-seq),force,1000,0.6082,2553.798,1530.075,954.0,0.182
+Rust-Ruby DD,Qwen KD-pj (full-seq),direct,0,,,,,
+Java-Python SD,Qwen SFT-r (full-seq),gen_paper,0,,,,,
+Java-Python SD,Qwen SFT-r (full-seq),gen_lenient,1000,0.7739,524.211,7.0,7.0,0.0
+Java-Python SD,Qwen SFT-r (full-seq),direct,1000,0.7890,,,,
+Java-Python DD,Qwen SFT-r (full-seq),gen_paper,0,,,,,
+Java-Python DD,Qwen SFT-r (full-seq),gen_lenient,999,0.7328,743.829,6.995,7.0,0.0
+Java-Python DD,Qwen SFT-r (full-seq),direct,999,0.7436,,,,
+Rust-Ruby DD,Qwen SFT-r (full-seq),gen_paper,0,,,,,
+Rust-Ruby DD,Qwen SFT-r (full-seq),gen_lenient,999,0.6935,2666.21,7.438,7.0,0.0
+Rust-Ruby DD,Qwen SFT-r (full-seq),direct,1000,0.7104,,,,
+Java-Python SD,Qwen KD-pj (answer-only),gen_paper,13,0.0100,,,,
+Java-Python SD,Qwen KD-pj (answer-only),gen_lenient,862,0.5775,,,,
+Java-Python SD,Qwen KD-pj (answer-only),force,1000,0.6294,556.457,1403.932,853.5,0.154
+Java-Python SD,Qwen KD-pj (answer-only),direct,0,,,,,
+Java-Python DD,Qwen KD-pj (answer-only),gen_paper,7,0.0000,,,,
+Java-Python DD,Qwen KD-pj (answer-only),gen_lenient,876,0.6576,,,,
+Java-Python DD,Qwen KD-pj (answer-only),force,1000,0.7033,773.586,1386.023,916.0,0.135
+Java-Python DD,Qwen KD-pj (answer-only),direct,0,,,,,
+Rust-Ruby DD,Qwen KD-pj (answer-only),gen_paper,9,0.0040,,,,
+Rust-Ruby DD,Qwen KD-pj (answer-only),gen_lenient,866,0.6292,,,,
+Rust-Ruby DD,Qwen KD-pj (answer-only),force,1000,0.6728,2553.798,1413.585,935.5,0.142
+Rust-Ruby DD,Qwen KD-pj (answer-only),direct,0,,,,,
+Java-Python SD,Qwen SFT-r (answer-only),gen_paper,0,,,,,
+Java-Python SD,Qwen SFT-r (answer-only),gen_lenient,1000,0.8756,524.211,7.0,7.0,0.0
+Java-Python SD,Qwen SFT-r (answer-only),direct,1000,0.8805,,,,
+Java-Python DD,Qwen SFT-r (answer-only),gen_paper,0,,,,,
+Java-Python DD,Qwen SFT-r (answer-only),gen_lenient,1000,0.8279,743.829,7.0,7.0,0.0
+Java-Python DD,Qwen SFT-r (answer-only),direct,1000,0.8293,,,,
+Rust-Ruby DD,Qwen SFT-r (answer-only),gen_paper,0,,,,,
+Rust-Ruby DD,Qwen SFT-r (answer-only),gen_lenient,1000,0.7787,2666.21,7.0,7.0,0.0
+Rust-Ruby DD,Qwen SFT-r (answer-only),direct,1000,0.7831,,,,

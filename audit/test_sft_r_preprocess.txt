@@ -1,0 +1,6 @@
+phi               rows 5939  max len 35499  p99 4820  over 4096: 71  label-check failures: 0
+                  example supervised tail: 'Yes<|end|>'
+qwen-full         rows 5939  max len 25048  p99 3741  over 4096: 54  label-check failures: 0
+                  example supervised tail: 'end|><|im_end|>'
+qwen-answer-only  rows 5939  max len 25048  p99 3741  over 4096: 54  label-check failures: 0
+                  example supervised tail: 'end|><|im_end|>'

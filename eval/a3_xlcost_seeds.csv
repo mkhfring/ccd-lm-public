@@ -1,0 +1,9 @@
+family,seed,rule,N,coverage,precision,recall,f1_strict,fpr,pr_auc,capped_share,looping_share,looping_share_of_capped,gen_tokens_median
+KD-pj-AO Qwen,s42,force,1200,1.0,0.9982,0.9017,0.9475,0.0017,0.9778,0.0733,0.0725,0.9886,744.5
+SFT-r-AO Qwen,s42,gen_lenient,1200,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,,7.0
+KD-pj-AO Qwen,s43,force,1200,1.0,0.9882,0.835,0.9051,0.01,0.9673,0.1167,0.1133,0.9714,774.5
+SFT-r-AO Qwen,s43,gen_lenient,1200,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,,7.0
+KD-pj-AO Qwen,s44,force,1200,1.0,0.9903,0.8533,0.9167,0.0083,0.9776,0.1025,0.0992,0.9675,706.0
+SFT-r-AO Qwen,s44,gen_lenient,1200,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,,7.0
+KD-pj-AO Qwen,mean±sd (n=3),,,,,,0.9231±0.0219,,0.9743±0.0060,,,,
+SFT-r-AO Qwen,mean±sd (n=3),,,,,,1.0000±0.0000,,1.0000±0.0000,,,,

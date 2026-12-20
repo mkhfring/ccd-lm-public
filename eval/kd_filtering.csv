@@ -1,0 +1,12 @@
+stage,total,clones,non_clones,share_of_seeds
+seeds,10000,5000,5000,1.0
+requested,8227,4179,4048,0.8227
+answered,6722,2453,4269,0.6722
+reasoning,6604,2401,4203,0.6604
+answered_and_reasoning,6603,2400,4203,0.6603
+parsed,6722,2453,4269,0.6722
+teacher_ok,6528,2259,4269,0.6528
+correct_index,6528,2259,4269,0.6528
+missing_index,194,194,0,0.0194
+kd_all_pj,6603,2400,4203,0.6603
+kd_v2,5877,2212,3665,0.5877

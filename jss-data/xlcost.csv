@@ -1,0 +1,8 @@
+family,seed,rule,N,coverage,precision,recall,f1_strict,fpr,pr_auc
+base-qwen,,force,1200,1.0,0.9554,1.0,0.9772,0.0467,0.9836
+KD-pj-AO Qwen,s42,force,1200,1.0,0.9982,0.9017,0.9475,0.0017,0.9778
+SFT-r-AO Qwen,s42,gen_lenient,1200,1.0,1.0,1.0,1.0,0.0,1.0
+KD-pj-AO Qwen,s43,force,1200,1.0,0.9882,0.835,0.9051,0.01,0.9673
+SFT-r-AO Qwen,s43,gen_lenient,1200,1.0,1.0,1.0,1.0,0.0,1.0
+KD-pj-AO Qwen,s44,force,1200,1.0,0.9903,0.8533,0.9167,0.0083,0.9776
+SFT-r-AO Qwen,s44,gen_lenient,1200,1.0,1.0,1.0,1.0,0.0,1.0

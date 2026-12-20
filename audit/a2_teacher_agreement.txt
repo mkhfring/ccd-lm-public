@@ -1,0 +1,19 @@
+
+KD-pj v2: pair, gold, teacher -> n
+   ('Java-Python', 'No', 'No') 3698
+   ('Java-Python', 'Yes', 'No') 170
+   ('Java-Python', 'Yes', 'Yes') 2071
+
+KD-all: pair, gold, teacher -> n
+   ('Java-Python', 'No', 'No') 4203
+   ('Java-Python', 'Yes', 'No') 189
+   ('Java-Python', 'Yes', 'Yes') 2211
+   ('Java-Rust', 'No', 'No') 946
+   ('Java-Rust', 'Yes', 'No') 50
+   ('Java-Rust', 'Yes', 'Yes') 420
+   ('Python-Rust', 'No', 'No') 911
+   ('Python-Rust', 'Yes', 'No') 38
+   ('Python-Rust', 'Yes', 'Yes') 392
+   ('Ruby-Rust', 'No', 'No') 910
+   ('Ruby-Rust', 'Yes', 'No') 37
+   ('Ruby-Rust', 'Yes', 'Yes') 364

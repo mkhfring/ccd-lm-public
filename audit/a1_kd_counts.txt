@@ -1,0 +1,35 @@
+
+seeds all-pairs (train_data_clones): 16000
+  Java-Python    label=0  5000
+  Java-Python    label=1  5000
+  Java-Rust      label=0  1000
+  Java-Rust      label=1  1000
+  Python-Rust    label=0  1000
+  Python-Rust    label=1  1000
+  Ruby-Rust      label=0  1000
+  Ruby-Rust      label=1  1000
+
+seeds python_java_clones: 10000
+  Java-Python    label=0  5000
+  Java-Python    label=1  5000
+
+KD all-pairs rows 10671, unique idx 10671, missing in seeds 0
+
+KD all-pairs retained: 10671
+  Java-Python    label=0  4203
+  Java-Python    label=1  2400
+  Java-Rust      label=0  946
+  Java-Rust      label=1  470
+  Python-Rust    label=0  911
+  Python-Rust    label=1  430
+  Ruby-Rust      label=0  910
+  Ruby-Rust      label=1  401
+
+KD v2 (PJ) rows 5939, unique idx 5877, missing in PJ seeds 0
+
+KD v2 retained (mapped to python_java_clones): 5939
+  Java-Python    label=0  3698
+  Java-Python    label=1  2241
+
+PJ seed idx that match the same submission pair in all-pairs seeds: 10000 / 10000
+KD v2 idx also in KD all-pairs PJ subset: 5877 / 5877

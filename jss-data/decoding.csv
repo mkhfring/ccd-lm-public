@@ -1,0 +1,25 @@
+test,student,model,decoding,capped_share,looping_share,looping_share_of_capped,gen_tokens_median,cov_lenient,f1_lenient,f1_force,precision_force,recall_force,fpr_force
+Java-Python SD,Phi-3,KD-pj Phi-3 s42,no penalty,0.114,0.1,0.8772,858.0,0.927,0.6555,0.6433,0.9835,0.478,0.008
+Java-Python SD,Phi-3,KD-pj Phi-3 s42,penalty 1.1,0.046,0.027,0.587,1313.5,0.96,0.4574,0.4479,0.9605,0.292,0.012
+Java-Python SD,Phi-3,SFT-r Phi-3 s42,no penalty,0.0,0.0,,2.0,1.0,0.8575,,,,
+Java-Python SD,Qwen,KD-pj Qwen s42,no penalty,0.154,0.151,0.9805,853.5,0.862,0.5775,0.6294,0.9872,0.462,0.006
+Java-Python SD,Qwen,KD-pj Qwen s42,penalty 1.1,0.113,0.09,0.7965,882.5,0.908,0.5801,0.6025,0.9954,0.432,0.002
+Java-Python SD,Qwen,SFT-r Qwen s42,no penalty,0.0,0.0,,7.0,1.0,0.8756,,,,
+Java-Python DD,Phi-3,KD-pj Phi-3 s42,no penalty,0.105,0.091,0.8667,921.5,0.919,0.6967,0.7092,0.9789,0.556,0.012
+Java-Python DD,Phi-3,KD-pj Phi-3 s42,penalty 1.1,0.056,0.042,0.75,1401.5,0.946,0.5581,0.5609,0.9612,0.396,0.016
+Java-Python DD,Phi-3,SFT-r Phi-3 s42,no penalty,0.0,0.0,,2.0,1.0,0.8691,,,,
+Java-Python DD,Qwen,KD-pj Qwen s42,no penalty,0.135,0.133,0.9852,916.0,0.876,0.6576,0.7033,0.9752,0.55,0.014
+Java-Python DD,Qwen,KD-pj Qwen s42,penalty 1.1,0.105,0.087,0.8286,975.0,0.91,0.6512,0.679,1.0,0.514,0.0
+Java-Python DD,Qwen,SFT-r Qwen s42,no penalty,0.0,0.0,,7.0,1.0,0.8279,,,,
+Rust-Ruby DD,Phi-3,KD-pj Phi-3 s42,no penalty,0.101,0.085,0.8416,857.5,0.934,0.67,0.6641,0.9446,0.512,0.03
+Rust-Ruby DD,Phi-3,KD-pj Phi-3 s42,penalty 1.1,0.06,0.041,0.6833,1372.5,0.943,0.4488,0.4414,0.8855,0.294,0.038
+Rust-Ruby DD,Phi-3,SFT-r Phi-3 s42,no penalty,0.0,0.0,,2.0,1.0,0.7503,,,,
+Rust-Ruby DD,Qwen,KD-pj Qwen s42,no penalty,0.142,0.138,0.9718,935.5,0.866,0.6292,0.6728,0.9961,0.508,0.002
+Rust-Ruby DD,Qwen,KD-pj Qwen s42,penalty 1.1,0.125,0.103,0.824,1002.0,0.899,0.624,0.6389,0.9714,0.476,0.014
+Rust-Ruby DD,Qwen,SFT-r Qwen s42,no penalty,0.0,0.0,,7.0,1.0,0.7787,,,,
+Java-Python SD,Phi-3,KD-pj Phi-3 s42,frequency penalty 0.1,0.173,0.095,0.5491,826.5,0.889,0.5429,0.5661,0.9803,0.398,0.008
+Java-Python SD,Qwen,KD-pj Qwen s42,frequency penalty 0.1,0.116,0.063,0.5431,831.0,0.909,0.5519,0.5718,0.9901,0.402,0.004
+Java-Python DD,Phi-3,KD-pj Phi-3 s42,frequency penalty 0.1,0.199,0.098,0.4925,916.5,0.841,0.5696,0.6033,0.969,0.438,0.014
+Java-Python DD,Qwen,KD-pj Qwen s42,frequency penalty 0.1,0.111,0.052,0.4685,897.0,0.907,0.6446,0.6667,1.0,0.5,0.0
+Rust-Ruby DD,Phi-3,KD-pj Phi-3 s42,frequency penalty 0.1,0.172,0.093,0.5407,806.0,0.858,0.524,0.5714,0.9533,0.408,0.02
+Rust-Ruby DD,Qwen,KD-pj Qwen s42,frequency penalty 0.1,0.093,0.056,0.6022,917.5,0.919,0.6283,0.6542,0.9919,0.488,0.004

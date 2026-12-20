@@ -1,0 +1,11 @@
+group,answer,reasoning,parse,teacher,correct_index,label,n
+kd_all_pj_not_in_v2,answered,reasoning,parsed,teacher_ok,in_correct_index,clone,169
+kd_all_pj_not_in_v2,answered,reasoning,parsed,teacher_ok,in_correct_index,non_clone,538
+kd_all_pj_not_in_v2,answered,reasoning,parsed,teacher_wrong,not_in_correct_index,clone,19
+kd_v2,answered,reasoning,parsed,teacher_ok,in_correct_index,clone,2042
+kd_v2,answered,reasoning,parsed,teacher_ok,in_correct_index,non_clone,3665
+kd_v2,answered,reasoning,parsed,teacher_wrong,not_in_correct_index,clone,170
+teacher_ok_not_in_v2,answered,no_reasoning,parsed,teacher_ok,in_correct_index,clone,48
+teacher_ok_not_in_v2,answered,no_reasoning,parsed,teacher_ok,in_correct_index,non_clone,66
+teacher_ok_not_in_v2,answered,reasoning,parsed,teacher_ok,in_correct_index,clone,169
+teacher_ok_not_in_v2,answered,reasoning,parsed,teacher_ok,in_correct_index,non_clone,538

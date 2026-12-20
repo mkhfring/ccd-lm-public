@@ -1,0 +1,33 @@
+test file                          train set        N  prob∩ pairs w/ shared prob pairs w/ shared sub same pair
+test_different_Java_Python.jsonl   KD-pj (v2)    1000      0                    0                   0         0
+test_different_Java_Python.jsonl   KD-all        1000      0                    0                   0         0
+test_different_Java_Python.jsonl   all seeds     1000      0                    0                   0         0
+                                   labels {'1': 500, '0': 500}, unique problems 96
+test_different_Rust_Java.jsonl     KD-pj (v2)    1000      0                    0                   0         0
+test_different_Rust_Java.jsonl     KD-all        1000      0                    0                   0         0
+test_different_Rust_Java.jsonl     all seeds     1000      0                    0                   0         0
+                                   labels {'1': 500, '0': 500}, unique problems 96
+test_different_Rust_Python.jsonl   KD-pj (v2)    1000      0                    0                   0         0
+test_different_Rust_Python.jsonl   KD-all        1000      0                    0                   0         0
+test_different_Rust_Python.jsonl   all seeds     1000      0                    0                   0         0
+                                   labels {'1': 500, '0': 500}, unique problems 94
+test_different_Rust_Ruby.jsonl     KD-pj (v2)    1000      0                    0                   0         0
+test_different_Rust_Ruby.jsonl     KD-all        1000      0                    0                   0         0
+test_different_Rust_Ruby.jsonl     all seeds     1000      0                    0                   0         0
+                                   labels {'1': 500, '0': 500}, unique problems 94
+test_same_Java_Python.jsonl        KD-pj (v2)    1000      0                    0                   8         0
+test_same_Java_Python.jsonl        KD-all        1000     87                  999                 367         0
+test_same_Java_Python.jsonl        all seeds     1000     88                 1000                 474         0
+                                   labels {'0': 500, '1': 500}, unique problems 88
+test_same_Rust_Java.jsonl          KD-pj (v2)    1000      1                    5                  18         0
+test_same_Rust_Java.jsonl          KD-all        1000     86                  998                 958         3
+test_same_Rust_Java.jsonl          all seeds     1000     87                  999                1000         4
+                                   labels {'0': 500, '1': 500}, unique problems 88
+test_same_Rust_Python.jsonl        KD-pj (v2)    1000      1                    1                   2         0
+test_same_Rust_Python.jsonl        KD-all        1000     86                 1000                 965       677
+test_same_Rust_Python.jsonl        all seeds     1000     86                 1000                1000      1000
+                                   labels {'0': 500, '1': 500}, unique problems 86
+test_same_Rust_Ruby.jsonl          KD-pj (v2)    1000      0                    0                   0         0
+test_same_Rust_Ruby.jsonl          KD-all        1000     79                  997                 983         1
+test_same_Rust_Ruby.jsonl          all seeds     1000     80                 1000                1000         4
+                                   labels {'0': 500, '1': 500}, unique problems 80

@@ -1,0 +1,46 @@
+test_set,condition,prompt,rule,strict_f1,coverage,strict_fpr
+Java-Python SD,Phi-3 base,paper,force,0.6934673366834171,1.0,0.04
+Java-Python DD,Phi-3 base,paper,force,0.7418604651162791,1.0,0.082
+Rust-Ruby DD,Phi-3 base,paper,force,0.545201668984701,1.0,0.046
+Java-Python SD,"Phi-3 base, guided prompt",gp,force,0.6218034993270525,1.0,0.024
+Java-Python DD,"Phi-3 base, guided prompt",gp,force,0.6745718050065876,1.0,0.006
+Rust-Ruby DD,"Phi-3 base, guided prompt",gp,force,0.18181818181818182,1.0,0.0
+Java-Python SD,Phi-3 KD-pj,paper,force,0.6433378196500673,1.0,0.008
+Java-Python DD,Phi-3 KD-pj,paper,force,0.7091836734693877,1.0,0.012
+Rust-Ruby DD,Phi-3 KD-pj,paper,force,0.6640726329442282,1.0,0.03
+Java-Python SD,Phi-3 SFT-r,train,gen_lenient,0.8574660633484162,1.0,0.01
+Java-Python DD,Phi-3 SFT-r,train,gen_lenient,0.8690869086908691,1.0,0.028
+Rust-Ruby DD,Phi-3 SFT-r,train,gen_lenient,0.7503045066991474,1.0,0.026
+Java-Python SD,"Phi-3 SFT-a (all pairs, gold labels)",train,gen_lenient,0.9366053169734151,1.0,0.04
+Java-Python DD,"Phi-3 SFT-a (all pairs, gold labels)",train,gen_lenient,0.8888888888888888,1.0,0.03
+Rust-Ruby DD,"Phi-3 SFT-a (all pairs, gold labels)",train,gen_lenient,0.8453837597330367,1.0,0.038
+Java-Python SD,Qwen base,paper,force,0.8861712135465664,1.0,0.184
+Java-Python DD,Qwen base,paper,force,0.7851458885941645,1.0,0.374
+Rust-Ruby DD,Qwen base,paper,force,0.7438540840602696,1.0,0.584
+Java-Python SD,"Qwen base, guided prompt",gp,force,0.7947178871548619,1.0,0.004
+Java-Python DD,"Qwen base, guided prompt",gp,force,0.7913669064748201,1.0,0.008
+Rust-Ruby DD,"Qwen base, guided prompt",gp,force,0.4655436447166922,1.0,0.002
+Java-Python SD,Qwen KD-pj (full-seq),paper,force,0.5140324963072378,1.0,0.006
+Java-Python DD,Qwen KD-pj (full-seq),paper,force,0.6453333333333333,1.0,0.016
+Rust-Ruby DD,Qwen KD-pj (full-seq),paper,force,0.6082191780821918,1.0,0.016
+Java-Python SD,Qwen SFT-r (full-seq),train,gen_lenient,0.7738814993954051,1.0,0.014
+Java-Python DD,Qwen SFT-r (full-seq),train,gen_lenient,0.7328431372549019,0.999,0.034
+Rust-Ruby DD,Qwen SFT-r (full-seq),train,gen_lenient,0.6934673366834171,0.999,0.04
+Java-Python SD,Qwen KD-pj (answer-only),paper,force,0.6294277929155313,1.0,0.006
+Java-Python DD,Qwen KD-pj (answer-only),paper,force,0.7033248081841432,1.0,0.014
+Rust-Ruby DD,Qwen KD-pj (answer-only),paper,force,0.6728476821192053,1.0,0.002
+Java-Python SD,Qwen SFT-r (answer-only),train,gen_lenient,0.8755555555555555,1.0,0.012
+Java-Python DD,Qwen SFT-r (answer-only),train,gen_lenient,0.827906976744186,1.0,0.008
+Rust-Ruby DD,Qwen SFT-r (answer-only),train,gen_lenient,0.7787182587666264,1.0,0.01
+Java-Python SD,"Qwen SFT-a (answer-only, all pairs, gold labels)",train,gen_lenient,0.9368318756073858,1.0,0.094
+Java-Python DD,"Qwen SFT-a (answer-only, all pairs, gold labels)",train,gen_lenient,0.8732394366197183,1.0,0.04
+Rust-Ruby DD,"Qwen SFT-a (answer-only, all pairs, gold labels)",train,gen_lenient,0.8928950159066809,1.0,0.044
+Java-Python SD,Qwen CLS (classification head),train,cls,0.8720800889877642,1.0,0.014
+Java-Python DD,Qwen CLS (classification head),train,cls,0.8325581395348837,1.0,0.004
+Rust-Ruby DD,Qwen CLS (classification head),train,cls,0.8032979976442874,1.0,0.016
+Java-Python SD,"Qwen3-4B (off-the-shelf, thinking)",paper,gen_lenient,0.5097,1.0,0.0
+Java-Python DD,"Qwen3-4B (off-the-shelf, thinking)",paper,gen_lenient,0.552,0.998,0.002
+Rust-Ruby DD,"Qwen3-4B (off-the-shelf, thinking)",paper,gen_lenient,0.2574,0.999,0.002
+Java-Python SD,UniXcoder (encoder),-,cls,0.6037321624588364,1.0,0.272
+Java-Python DD,UniXcoder (encoder),-,cls,0.49548387096774194,1.0,0.166
+Rust-Ruby DD,UniXcoder (encoder),-,cls,0.5,1.0,0.26

@@ -1,0 +1,7 @@
+data,recipe,rows,over_4096,over_share,prompt_cut,conclusion_lost,answer_all_lost,answer_tokens_lost_total,len_median,len_p99,len_max
+kd_v2,phi,5939,186,0.0313,71,30,0,32532,1480,6606,36290
+kd_v2,qwen,5939,112,0.0189,54,112,54,95179,1254,5479,25754
+sft_r,phi,5939,71,0.012,71,0,0,0,546,4822,35501
+sft_r,qwen,5939,54,0.0091,54,54,54,378,429,3741,25048
+sft_a,phi,10000,189,0.0189,189,0,0,0,546,7301,45223
+sft_a,qwen,10000,151,0.0151,151,151,151,1057,429,5467,31912

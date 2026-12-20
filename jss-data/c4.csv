@@ -1,0 +1,4 @@
+seed,epoch,cutoff,sd_f1,sd_accuracy,sd_average_precision,dd_f1,dd_accuracy,dd_average_precision
+42,1,.03,.649,.555,.593,.677,.602,.632
+43,4,.13,.683,.654,.717,.715,.656,.781
+44,4,.86,.442,.629,.796,.265,.551,.629

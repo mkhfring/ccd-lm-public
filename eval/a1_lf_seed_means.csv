@@ -1,0 +1,4 @@
+test,n_seeds,f1_natural_lf,f1_natural_sft,f1_tuned_lf,f1_tuned_sft,recall_tuned_lf,recall_tuned_sft,fpr_tuned_lf,fpr_tuned_sft,accuracy_tuned_lf,accuracy_tuned_sft,pr_auc_lf,pr_auc_sft
+test_same_Java_Python,3,0.7848,0.8676,0.88,0.9297,0.792,0.966,0.0073,0.1127,0.8923,0.9267,0.9877,0.9859
+test_different_Java_Python,3,0.7779,0.8325,0.8394,0.8793,0.7307,0.8847,0.01,0.128,0.8603,0.8783,0.9551,0.9582
+test_different_Rust_Ruby,3,0.7251,0.7883,0.8213,0.8241,0.7147,0.9207,0.0233,0.318,0.8457,0.8013,0.9527,0.9446

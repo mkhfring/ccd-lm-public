@@ -1,0 +1,67 @@
+test,family,seed,f1_strict,precision,recall,coverage,pr_auc
+test_same_Java_Python,KD-pj Phi,s42,0.6433,0.9835,0.478,1.0,0.8061
+test_same_Java_Python,KD-pj Phi,s43,0.6351,0.9792,0.47,1.0,0.8233
+test_same_Java_Python,KD-pj Phi,s44,0.6369,0.9874,0.47,1.0,0.7884
+test_same_Java_Python,KD-pj Phi,mean±sd (n=3),0.6384±0.0043,,,,0.8060±0.0174
+test_same_Java_Python,SFT-r Phi,s42,0.8575,0.987,0.758,1.0,0.9757
+test_same_Java_Python,SFT-r Phi,s43,0.8187,0.9859,0.7,1.0,0.9698
+test_same_Java_Python,SFT-r Phi,s44,0.8113,0.9885,0.688,1.0,0.9774
+test_same_Java_Python,SFT-r Phi,mean±sd (n=3),0.8292±0.0248,,,,0.9743±0.0040
+test_same_Java_Python,KD-pj-AO Qwen,s42,0.6294,0.9872,0.462,1.0,0.8001
+test_same_Java_Python,KD-pj-AO Qwen,s43,0.5815,0.9764,0.414,1.0,0.8112
+test_same_Java_Python,KD-pj-AO Qwen,s44,0.6047,0.9864,0.436,1.0,0.8171
+test_same_Java_Python,KD-pj-AO Qwen,mean±sd (n=3),0.6052±0.0240,,,,0.8095±0.0086
+test_same_Java_Python,SFT-r-AO Qwen,s42,0.8756,0.985,0.788,1.0,0.9858
+test_same_Java_Python,SFT-r-AO Qwen,s43,0.8932,0.9809,0.82,1.0,0.9853
+test_same_Java_Python,SFT-r-AO Qwen,s44,0.8339,0.9945,0.718,1.0,0.9866
+test_same_Java_Python,SFT-r-AO Qwen,mean±sd (n=3),0.8676±0.0305,,,,0.9859±0.0007
+test_same_Java_Python,CLS Qwen,s42,0.8721,0.9825,0.784,1.0,0.9835
+test_same_Java_Python,CLS Qwen,s43,0.8768,0.985,0.79,1.0,0.988
+test_same_Java_Python,CLS Qwen,s44,0.8277,1.0,0.706,1.0,0.988
+test_same_Java_Python,CLS Qwen,mean±sd (n=3),0.8589±0.0271,,,,0.9865±0.0026
+test_same_Java_Python,SFT-a Phi,s42,0.9366,0.9582,0.916,1.0,0.9866
+test_same_Java_Python,SFT-a-AO Qwen,s42,0.9368,0.9112,0.964,1.0,0.9814
+test_different_Java_Python,KD-pj Phi,s42,0.7092,0.9789,0.556,1.0,0.8359
+test_different_Java_Python,KD-pj Phi,s43,0.7413,0.9803,0.596,1.0,0.8624
+test_different_Java_Python,KD-pj Phi,s44,0.7241,0.9862,0.572,1.0,0.8507
+test_different_Java_Python,KD-pj Phi,mean±sd (n=3),0.7248±0.0161,,,,0.8496±0.0133
+test_different_Java_Python,SFT-r Phi,s42,0.8691,0.9658,0.79,1.0,0.9598
+test_different_Java_Python,SFT-r Phi,s43,0.8425,0.9814,0.738,1.0,0.9559
+test_different_Java_Python,SFT-r Phi,s44,0.8523,0.9767,0.756,1.0,0.9611
+test_different_Java_Python,SFT-r Phi,mean±sd (n=3),0.8546±0.0135,,,,0.9589±0.0027
+test_different_Java_Python,KD-pj-AO Qwen,s42,0.7033,0.9752,0.55,1.0,0.8454
+test_different_Java_Python,KD-pj-AO Qwen,s43,0.6883,0.9815,0.53,1.0,0.8463
+test_different_Java_Python,KD-pj-AO Qwen,s44,0.6831,0.9741,0.526,1.0,0.8575
+test_different_Java_Python,KD-pj-AO Qwen,mean±sd (n=3),0.6916±0.0105,,,,0.8497±0.0067
+test_different_Java_Python,SFT-r-AO Qwen,s42,0.8279,0.9889,0.712,1.0,0.9593
+test_different_Java_Python,SFT-r-AO Qwen,s43,0.8565,0.9844,0.758,1.0,0.9617
+test_different_Java_Python,SFT-r-AO Qwen,s44,0.8132,0.9858,0.692,1.0,0.9536
+test_different_Java_Python,SFT-r-AO Qwen,mean±sd (n=3),0.8325±0.0220,,,,0.9582±0.0041
+test_different_Java_Python,CLS Qwen,s42,0.8326,0.9944,0.716,1.0,0.961
+test_different_Java_Python,CLS Qwen,s43,0.8356,0.9918,0.722,1.0,0.968
+test_different_Java_Python,CLS Qwen,s44,0.8071,0.9971,0.678,1.0,0.9622
+test_different_Java_Python,CLS Qwen,mean±sd (n=3),0.8251±0.0156,,,,0.9637±0.0038
+test_different_Java_Python,SFT-a Phi,s42,0.8889,0.9649,0.824,1.0,0.9635
+test_different_Java_Python,SFT-a-AO Qwen,s42,0.8732,0.9527,0.806,1.0,0.9531
+test_different_Rust_Ruby,KD-pj Phi,s42,0.6641,0.9446,0.512,1.0,0.8096
+test_different_Rust_Ruby,KD-pj Phi,s43,0.6667,0.9623,0.51,1.0,0.8394
+test_different_Rust_Ruby,KD-pj Phi,s44,0.6667,0.9483,0.514,1.0,0.789
+test_different_Rust_Ruby,KD-pj Phi,mean±sd (n=3),0.6658±0.0015,,,,0.8127±0.0254
+test_different_Rust_Ruby,SFT-r Phi,s42,0.7503,0.9595,0.616,1.0,0.9365
+test_different_Rust_Ruby,SFT-r Phi,s43,0.695,0.9747,0.54,1.0,0.9329
+test_different_Rust_Ruby,SFT-r Phi,s44,0.7178,0.9929,0.562,1.0,0.9491
+test_different_Rust_Ruby,SFT-r Phi,mean±sd (n=3),0.7210±0.0278,,,,0.9395±0.0085
+test_different_Rust_Ruby,KD-pj-AO Qwen,s42,0.6728,0.9961,0.508,1.0,0.8207
+test_different_Rust_Ruby,KD-pj-AO Qwen,s43,0.6296,0.9789,0.464,1.0,0.821
+test_different_Rust_Ruby,KD-pj-AO Qwen,s44,0.6781,0.9885,0.516,1.0,0.8479
+test_different_Rust_Ruby,KD-pj-AO Qwen,mean±sd (n=3),0.6602±0.0266,,,,0.8299±0.0156
+test_different_Rust_Ruby,SFT-r-AO Qwen,s42,0.7787,0.9847,0.644,1.0,0.9491
+test_different_Rust_Ruby,SFT-r-AO Qwen,s43,0.8324,0.9682,0.73,1.0,0.942
+test_different_Rust_Ruby,SFT-r-AO Qwen,s44,0.7537,0.9808,0.612,1.0,0.9426
+test_different_Rust_Ruby,SFT-r-AO Qwen,mean±sd (n=3),0.7883±0.0402,,,,0.9446±0.0039
+test_different_Rust_Ruby,CLS Qwen,s42,0.8033,0.9771,0.682,1.0,0.9384
+test_different_Rust_Ruby,CLS Qwen,s43,0.8071,0.9884,0.682,1.0,0.9578
+test_different_Rust_Ruby,CLS Qwen,s44,0.733,0.9898,0.582,1.0,0.9507
+test_different_Rust_Ruby,CLS Qwen,mean±sd (n=3),0.7811±0.0417,,,,0.9490±0.0098
+test_different_Rust_Ruby,SFT-a Phi,s42,0.8454,0.9524,0.76,1.0,0.9502
+test_different_Rust_Ruby,SFT-a-AO Qwen,s42,0.8929,0.9503,0.842,1.0,0.9577
